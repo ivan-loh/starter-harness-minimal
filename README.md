@@ -1,6 +1,6 @@
 > This is the `starter-harness-minimal` template repository.
 > Start here: [Use this template](https://github.com/ivan-loh/starter-harness-minimal/generate)
-> Need more structure? Compare the variants in [starter-harness-scaffolds](https://github.com/ivan-loh/starter-harness-scaffolds).
+> Need more structure? Compare the variants in [starter-harness](https://github.com/ivan-loh/starter-harness).
 
 # {{PROJECT_NAME}}
 
