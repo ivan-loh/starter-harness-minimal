@@ -15,8 +15,9 @@
 ## Start Here
 
 1. Replace the placeholder text in this file.
-2. Read [docs/INDEX.md](docs/INDEX.md) to see what each doc is for.
-3. Fill in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md), [docs/PRD.md](docs/PRD.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and [docs/TESTING.md](docs/TESTING.md).
+2. Work through [TODO.md](TODO.md) for setup items that cannot be known before the template is copied.
+3. Read [docs/INDEX.md](docs/INDEX.md) to see what each doc is for.
+4. Fill in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md), [docs/PRD.md](docs/PRD.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and [docs/TESTING.md](docs/TESTING.md).
 
 ## Project Defaults
 
@@ -35,14 +36,18 @@
 
 ## For LLMs
 
-- Read [CLAUDE.md](CLAUDE.md) first.
-- Read [docs/INDEX.md](docs/INDEX.md) second.
+- Read [AGENTS.md](AGENTS.md) first.
+- Read [README.md](README.md) second for the project overview.
+- Read [docs/INDEX.md](docs/INDEX.md) third.
+- Read [TODO.md](TODO.md) before substantial work.
+- Read [CLAUDE.md](CLAUDE.md) after that if you are Claude Code.
 - Use [docs/INDEX.md](docs/INDEX.md) as the file map.
 - Update the right docs when behavior, structure, or process changes.
 
 ## Core Docs
 
 - [Project index](docs/INDEX.md)
+- [Template setup TODO](TODO.md)
 - [Development guide](docs/DEVELOPMENT.md)
 - [Product requirements](docs/PRD.md)
 - [Architecture](docs/ARCHITECTURE.md)
