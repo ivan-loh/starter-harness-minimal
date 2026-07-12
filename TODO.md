@@ -8,7 +8,9 @@ Delete or replace items as they become real project documentation. Do not leave 
 
 ## First Setup
 
-- [ ] Replace all `{{...}}` placeholders across the repository.
+- [ ] Delete the template banner at the top of `README.md`.
+- [ ] Replace all `{{...}}` placeholders across the repository (find them with `grep -rn '{{' .`).
+- [ ] Confirm the license type and copyright holder in `LICENSE`.
 - [ ] Replace scaffold examples and `TODO` markers with project-specific facts.
 - [ ] Add project owners and maintainer contacts.
 - [ ] Add a `.gitignore` for the project language, tools, secrets, local env files, build outputs, and caches.
@@ -43,6 +45,7 @@ Delete or replace items as they become real project documentation. Do not leave 
 
 ## Release Readiness
 
-- [ ] Document how the project is packaged or deployed.
-- [ ] Document rollback or recovery steps before production use.
-- [ ] Document support ownership and escalation path before production use.
+- [ ] Document packaging and deployment in a new Deployment section of `docs/DEVELOPMENT.md`.
+- [ ] Document rollback and recovery steps under Failure Posture in `docs/ARCHITECTURE.md` before production use.
+- [ ] Document support ownership and the escalation path in `README.md` before production use.
+- [ ] Consider moving to the `balanced` or `full` variant when release and operations work needs owning docs.

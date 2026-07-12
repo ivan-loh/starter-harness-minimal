@@ -47,5 +47,5 @@
 
 - Changed behavior is reflected in docs.
 - Document structure changes are reflected in `docs/INDEX.md`.
-- Validation evidence is captured.
-- Remaining risks or follow-ups are recorded.
+- Validation evidence (commands run and their outcomes) is included in the pull request description or task summary, per `docs/TESTING.md`.
+- Remaining risks or follow-ups are recorded in `docs/PRD.md` Open Questions or `TODO.md`.
