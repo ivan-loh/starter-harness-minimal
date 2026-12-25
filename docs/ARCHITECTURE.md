@@ -1,33 +1,42 @@
 # Architecture
 
-> Purpose: Describe the durable system shape, major boundaries, and the invariants the implementation should respect.
-> When to update: When major components, integrations, boundaries, or architectural decisions change.
-> Owner: {{OWNER_NAME}}.
+> Owns: Durable system shape that survives an implementation rewrite (boundaries, invariants, failure posture — keep transient details in source and `docs/plans/`). Update when: components, boundaries, invariants, or failure modes change.
+> Template stub: replace with real project facts and delete this line.
 
-## Scope
+## System Context
 
-Explain which parts of the system this document covers and what it intentionally leaves out.
+`TODO:` Describe the system boundary, external actors, and key external services. Start with a C4 System Context and Container view (a short ASCII or Mermaid diagram is enough).
 
-## Context
+## Codebase Map
 
-Summarize the system, its users, and its neighboring systems.
+Name coarse modules/directories; avoid volatile line numbers or exhaustive file lists.
 
-Recommended view: start with a system-context view (the system and its neighbors) and a container-level view (the major deployable pieces) before adding more detail. These are the first two levels of the [C4 model](https://c4model.com/diagrams).
+| Module / Domain | Path(s) | Semantic Owner (What It Owns) | Allowed Dependencies |
+| --- | --- | --- | --- |
+| Example module | `src/...` | Core domain rules | Shared types only |
 
-## Major Components
+## Dependency Rules & Parse-at-Boundary
 
-- Component 1: responsibility and interface
-- Component 2: responsibility and interface
+- **Allowed direction:** e.g., `Entrypoints / Adapters -> Services -> Domain -> Shared Types` (forbid reverse or circular imports). Enforced by: `TODO` (import linter / arch test).
+- **Parse, don't validate:** Decode untrusted inputs (HTTP, CLI, env, webhooks, external APIs, LLM output) once at ingress into typed internal models so core code does not carry raw untrusted data.
 
-## Data Flow
+## Invariants & Enforcement
 
-Describe the main request, event, or processing flows.
+If a review-only invariant breaks more than once, promote it to a type, lint rule, or automated test.
 
-## Invariants
+| Invariant (Positive or Negative) | Scope / Boundary | Enforced By (Type / Lint / Test / Schema / Review) |
+| --- | --- | --- |
+| Example invariant | Boundary | Automated test |
 
-- Invariant 1
-- Invariant 2
+## Anti-Slop Principles
+
+- **One semantic owner per rule/schema:** Never duplicate business rules, enums, or policy across handlers, fixtures, and tests.
+- **Extend before duplicating:** Check the Codebase Map before introducing parallel helpers or dependencies.
+- **Keep adapters thin:** Routes, CLI handlers, UI views, and storage adapters translate I/O only — never reimplement domain rules.
+- **Make invalid states unrepresentable:** Encode state transitions via types or state machines; fail loud at boundaries instead of adding speculative fallbacks, silent catches, or overlapping defensive checks deep inside core code.
+- **Delete dead code:** Remove unused paths instead of leaving commented blocks or speculative shims.
 
 ## Failure Posture
 
-Explain the important failure modes, expected recovery behavior, and operational guardrails.
+- **Failure modes & isolation:** `TODO` — per critical dependency, define timeouts, retries/circuit-breakers, idempotency, and degraded fallback posture.
+- **Rollback & recovery:** How to revert a bad deploy or back out a state/schema change safely.

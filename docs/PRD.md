@@ -1,43 +1,45 @@
-# Product Requirements Document
+# Product Requirements
 
-> Purpose: Define what should be built, why it matters, and how success will be measured.
-> When to update: When goals, scope, users, requirements, or success metrics change.
-> Owner: {{OWNER_NAME}}.
+> Owns: Product problem, users, scope, prioritized requirements, non-functional constraints, and open product questions. Update when: scope, goals, non-goals, or requirements change.
+> Template stub: replace with real project facts and delete this line.
 
 ## Status
 
-- Stage: `Draft`
-- Last reviewed: `{{CURRENT_DATE}}`
+- Stage: `Draft` (`Draft` | `Active` | `Superseded`)
 
-## Problem
+## Problem & Users
 
-Describe the problem this project solves.
+- **Problem:** Describe the user or business problem this project solves.
+- **Users:** List primary users, operators, or internal consumers.
 
-## Users
+## Scope & Non-Goals
 
-List the primary users, operators, or stakeholders.
+- **In scope (current release / MVP):** Concrete capabilities included now.
+- **Deferred (out of scope for now):** Capabilities planned for later iterations.
+- **Non-goals:** Explicit boundaries permanently excluded to prevent scope creep.
 
-## Goals
+## Goals & Success Metrics
 
-- Goal 1
-- Goal 2
-
-## Non-Goals
-
-- Non-goal 1
-- Non-goal 2
+- Define measurable outcomes and baseline-to-target or behavioral signals.
 
 ## Requirements
 
-- Functional requirement 1
-- Functional requirement 2
+`P0` = Must-have (MVP), `P1` = Should-have, `P2` = Later.
 
-## Success Metrics
+| ID | Priority | Requirement | Acceptance Signal |
+| --- | --- | --- | --- |
+| `REQ-01` | `P0` | Core capability | Observable outcome or test |
 
-- Metric 1
-- Metric 2
+## Non-Functional Requirements
+
+Mark inapplicable items `N/A — <reason>`.
+
+- **Performance & scale:** Latency, throughput, or data volume bounds.
+- **Security & privacy:** Auth, tenant isolation, PII handling, or compliance needs.
+- **Reliability & durability:** Availability expectations and acceptable data loss.
+- **Platform & compatibility:** Supported browsers, OSes, runtimes, or API clients.
+- **Cost & usage limits:** Infra, third-party API, or LLM token/rate ceilings.
 
 ## Open Questions
 
-- Question 1
-- Question 2
+- [ ] Question — Owner: `<owner>`, needed before: `<milestone>` *(do not silently guess on blocking ambiguity; confirm with the owner).*

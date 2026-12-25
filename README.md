@@ -5,44 +5,24 @@
 
 # {{PROJECT_NAME}}
 
-> Purpose: Be the main file for humans in the copied repository and explain what the project is, how to start, and where the main docs are.
-> When to update: When the project scope, setup steps, commands, ownership, or document links change.
-> Owner: {{OWNER_NAME}}.
-
-## Overview
-
 {{PROJECT_DESCRIPTION}}
 
-## Start Here
+## Quick Start
 
-1. Delete the template banner at the top of this file, then replace the placeholder text.
-2. Work through [TODO.md](TODO.md) for setup items that cannot be known before the template is copied.
-3. Read [docs/INDEX.md](docs/INDEX.md) to see what each doc is for.
-4. Add the real local setup commands to [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
-5. Fill in [docs/PRD.md](docs/PRD.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and [docs/TESTING.md](docs/TESTING.md).
+1. Complete [BOOTSTRAP.md](BOOTSTRAP.md) (delete it once initial setup is done).
+2. Review prerequisites and local environment setup in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+3. Run the daily install, dev, test, and verify commands listed in [AGENTS.md](AGENTS.md#commands).
 
-## Project Defaults
+## Documentation
 
-- Project slug: `{{PROJECT_SLUG}}`
-- Primary language: `{{PRIMARY_LANGUAGE}}`
-- Default branch: `{{DEFAULT_BRANCH}}`
-- Scaffold variant: `minimal`
-- Generated on: `{{CURRENT_DATE}}`
-
-## For LLMs
-
-- Coding agents: start at [AGENTS.md](AGENTS.md). Claude Code also loads [CLAUDE.md](CLAUDE.md) automatically.
-- The reading order and file map live in [docs/INDEX.md](docs/INDEX.md).
-
-## Core Docs
-
-- [Project index](docs/INDEX.md)
-- [Template setup TODO](TODO.md)
-- [Development guide](docs/DEVELOPMENT.md)
 - [Product requirements](docs/PRD.md)
 - [Architecture](docs/ARCHITECTURE.md)
+- [Development guide](docs/DEVELOPMENT.md)
 - [Testing strategy](docs/TESTING.md)
+- [Feature plan template](docs/plans/TEMPLATE.md)
 
-## Working Rules
+## Working Rules & Maintainers
 
-- The working rules for changes live in [AGENTS.md](AGENTS.md) and apply to humans and agents alike.
+- Working rules for humans and coding agents live in [AGENTS.md](AGENTS.md) (`CLAUDE.md` imports it automatically).
+- Primary owner / maintainer: {{OWNER_NAME}}
+- License: see [LICENSE](LICENSE) (replace the template `MIT-0` license during bootstrap).
